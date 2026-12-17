@@ -332,6 +332,16 @@ for (const project of projectData) {
             errors.push('projects.json: missing gallery image ' + image.src);
         }
     }
+    if (project.applicationUrl) {
+        try {
+            const application = new URL(project.applicationUrl);
+            if (application.protocol !== 'https:' || !project.applicationLabel?.trim()) {
+                errors.push('projects.json: invalid application link for ' + project.slug);
+            }
+        } catch {
+            errors.push('projects.json: invalid application URL for ' + project.slug);
+        }
+    }
     for (const resource of project.resources || []) {
         if (!resource.label || !resource.url) errors.push('projects.json: incomplete resource for ' + project.slug);
     }

@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 const order = [
+    'visor-anatomico-odontologia',
     'auto-rc-v2-esp32',
     'gemelo-digital',
     'calidad-aire-esp32-s3',

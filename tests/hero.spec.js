@@ -36,8 +36,8 @@ test('hero, traveling, navigation and project detail remain functional', async (
         await expect(page.locator('.menu-toggle-v2')).toBeFocused();
     }
     await page.locator('.project-body-v2 h3 a').first().click();
-    await expect(page).toHaveURL(/proyectos\/gemelo-digital\/$/);
-    await expect(page.locator('h1')).toHaveText('Gemelo digital con ESP32-C3, BNO08x y Android');
+    await expect(page).toHaveURL(new RegExp('/proyectos/' + projects[0].slug + '/$'));
+    await expect(page.locator('h1')).toHaveText(projects[0].title);
     expect(errors).toEqual([]);
 });
 

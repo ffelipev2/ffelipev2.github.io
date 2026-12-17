@@ -488,6 +488,7 @@ function projectDetailPage(project) {
         ['challenges', 'Desafíos técnicos'],
         ['result', 'Resultados'],
         ['applications', 'Aplicaciones posibles'],
+        ['credits', 'Autoría del software y modelos anatómicos'],
         ['learning', 'Aprendizajes']
     ].flatMap(([field, heading]) => project[field] ? [
         '        <section class="section-v2 project-detail-section" aria-labelledby="project-' + field + '">',
@@ -574,7 +575,10 @@ function projectDetailPage(project) {
             '                            <button class="button-v2 button-primary-v2" type="button" data-inline-video="' + project.videoId + '" data-video-title="' + escapeHtml(project.title) + '">Ver demostración <span aria-hidden="true">▶</span></button>',
             '                            <a class="button-v2 button-outline-v2" href="' + project.videoUrl + '" target="_blank" rel="noopener noreferrer">Ver en YouTube <span aria-hidden="true">↗</span></a>'
         ].join('\n') : [
-            project.resources?.[0] ? '                            <a class="button-v2 button-primary-v2" href="' + escapeHtml(project.resources[0].url) + '" target="_blank" rel="noopener noreferrer">Ver repositorio <span aria-hidden="true">↗</span></a>' : '',
+            project.applicationUrl ? '                            <a class="button-v2 button-primary-v2" href="' + escapeHtml(project.applicationUrl) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(project.applicationLabel) + ' <span aria-hidden="true">↗</span></a>' : (
+                project.resources?.[0] ? '                            <a class="button-v2 button-primary-v2" href="' + escapeHtml(project.resources[0].url) + '" target="_blank" rel="noopener noreferrer">Ver repositorio <span aria-hidden="true">↗</span></a>' : ''
+            ),
+            project.applicationUrl && project.resources?.[0] ? '                            <a class="button-v2 button-outline-v2" href="' + escapeHtml(project.resources[0].url) + '" target="_blank" rel="noopener noreferrer">Ver código fuente <span aria-hidden="true">↗</span></a>' : '',
             project.images?.length ? '                            <a class="button-v2 button-outline-v2" href="#project-gallery-title">Ver imágenes <span aria-hidden="true">↓</span></a>' : ''
         ].filter(Boolean).join('\n'),
         '                        </div>',

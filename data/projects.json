@@ -1,5 +1,89 @@
 [
   {
+    "slug": "visor-anatomico-odontologia",
+    "title": "Visor anatómico 3D para Odontología",
+    "cardTitle": "Visor anatómico 3D para Odontología",
+    "seoTitle": "Visor anatómico 3D para Odontología | Felipe Flores",
+    "seoDescription": "Visor anatómico 3D de Felipe Flores para apoyar la enseñanza de odontología. Explora modelos de mandíbula, cráneo y diente con Three.js en el navegador.",
+    "image": "/images/visor-anatomico-odontologia/mandibula-texturizada.webp",
+    "imageWidth": 1600,
+    "imageHeight": 764,
+    "alt": "Captura real del visor anatómico 3D con una mandíbula texturizada, catálogo de modelos y controles de cámara",
+    "heroImage": {
+      "src": "/images/visor-anatomico-odontologia/mandibula-texturizada.webp",
+      "originalSrc": "/images/visor-anatomico-odontologia/mandibula-texturizada-original.jpg",
+      "width": 1600,
+      "height": 764,
+      "alt": "Mandíbula texturizada renderizada en la aplicación web Visor Anatómico 3D de Odontología"
+    },
+    "tags": [
+      "Three.js",
+      "WebGL",
+      "JavaScript",
+      "Educación superior"
+    ],
+    "description": "Plataforma web interactiva para apoyar la enseñanza de anatomía odontológica. Permite explorar, rotar y acercar modelos anatómicos 3D desde el navegador, conectando desarrollo de software e innovación educativa en salud.",
+    "topics": [],
+    "applicationUrl": "https://felipeflores.tech/odontologia3D/",
+    "applicationLabel": "Explorar visor 3D",
+    "objective": "Apoyar la comprensión de estructuras anatómicas y sus relaciones espaciales mediante un recurso interactivo para la enseñanza de odontología en educación superior.",
+    "problem": "El estudio de la anatomía requiere relacionar formas, superficies y posiciones desde distintos puntos de vista. El visor ofrece una manera de explorar estas relaciones con modelos tridimensionales durante clases, demostraciones y actividades de estudio.",
+    "architecture": "La aplicación utiliza HTML, CSS y módulos JavaScript. Un catálogo JSON define las rutas, descripciones y transformaciones de cada modelo. Three.js construye la escena y la renderiza con WebGL; OrbitControls permite manejar la cámara. Los archivos del visor, sus dependencias y sus modelos se sirven desde el mismo sitio, dentro de una aplicación web estática.",
+    "howItWorks": "El estudiante selecciona un modelo en el catálogo y lo explora mediante rotación, desplazamiento y zoom. Puede consultar su descripción y recentrar la cámara. En teléfonos se utilizan gestos táctiles y paneles para cambiar de modelo o abrir la información. El catálogo reúne dos mandíbulas, un cráneo, un cuerpo humano y un diente.",
+    "development": "El código separa la interfaz, la carga de modelos, el encuadre y la liberación de recursos. Admite GLB/glTF, OBJ con materiales MTL y STL. Las dos mandíbulas disponen de versiones GLB comprimidas con Meshopt. La carga informa su progreso, permite elegir otro modelo durante la descarga y conserva la última vista disponible si ocurre un error.",
+    "result": "El visor está disponible como aplicación web funcional. Permite cambiar entre cinco modelos, ajustar la cámara y consultar sus descripciones desde un navegador compatible con WebGL. Las capturas de esta ficha muestran la aplicación publicada y sus modelos renderizados.",
+    "applications": "Recurso de apoyo para clases, demostraciones guiadas y estudio de anatomía odontológica en educación superior. El proyecto conecta programación, visualización tridimensional y conocimiento del área de la salud, como base para la colaboración interdisciplinaria entre desarrollo de software y docencia odontológica.",
+    "credits": "Mi trabajo corresponde al desarrollo del visor web, su interfaz y la integración de los modelos en la aplicación. La autoría del software no incluye la autoría de las geometrías ni de las texturas de los modelos anatómicos.",
+    "software": [
+      "HTML y CSS para la estructura, los controles y la adaptación de la interfaz",
+      "JavaScript con módulos ES y mapas de importación",
+      "Three.js r160 y WebGL para la escena y el renderizado 3D",
+      "OrbitControls para rotación, desplazamiento y zoom de cámara",
+      "GLTFLoader con MeshoptDecoder, OBJLoader, MTLLoader y STLLoader",
+      "Catálogo JSON con descripciones, rutas y transformaciones de los modelos"
+    ],
+    "images": [
+      {
+        "src": "/images/visor-anatomico-odontologia/mandibula-texturizada.webp",
+        "originalSrc": "/images/visor-anatomico-odontologia/mandibula-texturizada-original.jpg",
+        "width": 1600,
+        "height": 764,
+        "alt": "Modelo de mandíbula con textura superficial seleccionado en el visor anatómico",
+        "caption": "Mandíbula 2: visualización de la superficie y la disposición de las piezas dentales. Captura real de la aplicación publicada."
+      },
+      {
+        "src": "/images/visor-anatomico-odontologia/mandibula.webp",
+        "originalSrc": "/images/visor-anatomico-odontologia/mandibula-original.jpg",
+        "width": 1600,
+        "height": 764,
+        "alt": "Vista oblicua del modelo Mandíbula 1 con catálogo y controles del visor 3D",
+        "caption": "Mandíbula 1: exploración de su forma desde una vista oblicua. Captura real de la aplicación publicada."
+      },
+      {
+        "src": "/images/visor-anatomico-odontologia/craneo.webp",
+        "originalSrc": "/images/visor-anatomico-odontologia/craneo-original.jpg",
+        "width": 1600,
+        "height": 764,
+        "alt": "Vista frontal del modelo de cráneo humano renderizado en el visor anatómico 3D",
+        "caption": "Cráneo: vista frontal del modelo seleccionado desde el catálogo. Captura real de la aplicación publicada."
+      }
+    ],
+    "resources": [
+      {
+        "label": "Código fuente del visor en GitHub",
+        "url": "https://github.com/ffelipev2/odontologia3D"
+      },
+      {
+        "label": "Documentación y uso del visor",
+        "url": "https://github.com/ffelipev2/odontologia3D/blob/main/README.md"
+      }
+    ],
+    "relatedProjects": [
+      "gemelo-digital",
+      "ufactory-lite-6"
+    ]
+  },
+  {
     "slug": "auto-rc-v2-esp32",
     "title": "Auto RC V2: vehículo de orugas con ESP32-S3 y FPV",
     "cardTitle": "Auto RC V2 con ESP32-S3",
