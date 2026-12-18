@@ -12,7 +12,7 @@ La presentación se mantiene en `data/projects.json` y se genera en portada, cat
 
 ## Catálogo y funciones comprobadas
 
-El catálogo actualizado contiene cinco modelos: Mandíbula y dentición en 3D, Implante dental en corte, Tercer molar inferior con inclusión horizontal, Molar en corte longitudinal y Diente. Se retiraron Cráneo y Humano del catálogo. Las dos mandíbulas anteriores permanecen como entradas ocultas en el catálogo del repositorio de la aplicación.
+El catálogo actualizado contiene seis modelos: Mandíbula y dentición en 3D, Fractura mandibular con osteosíntesis, Implante dental en corte, Tercer molar inferior con inclusión horizontal, Molar en corte longitudinal y Diente. La fractura mandibular con osteosíntesis ocupa la segunda posición. Se retiraron Cráneo y Humano del catálogo. Las dos mandíbulas anteriores permanecen como entradas ocultas en el catálogo del repositorio de la aplicación.
 
 La revisión visual confirmó marcadores turquesa en la mandíbula, el implante, el tercer molar y el molar en corte longitudinal. Se abrió el hotspot «Cuerpo del implante» y se comprobó su ficha explicativa. El control Anotaciones muestra u oculta los puntos. Los marcadores se ocultan cuando la geometría los tapa. El visor permite rotar, desplazar, ampliar y recentrar la cámara, además de recuperar la vista de un modelo durante la sesión.
 
