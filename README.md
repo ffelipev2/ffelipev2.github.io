@@ -22,7 +22,7 @@ Soy Felipe Flores, Ingeniero Civil Informático y Magíster en Alta Dirección y
 
 ## Proyectos y documentación
 
-- **[Visor anatómico 3D para Odontología](https://felipeflores.tech/proyectos/visor-anatomico-odontologia/):** recurso web para explorar modelos anatómicos con Three.js y WebGL en educación superior. [Explorar visor 3D](https://felipeflores.tech/odontologia3D/) · [Código del visor](https://github.com/ffelipev2/odontologia3D).
+- **[Visor anatómico 3D para Odontología](https://felipeflores.tech/proyectos/visor-anatomico-odontologia/):** recurso web con modelos 3D de autoría propia, cortes anatómicos y hotspots interactivos para apoyar la enseñanza de odontología. [Explorar visor 3D](https://felipeflores.tech/odontologia3D/) · [Código del visor](https://github.com/ffelipev2/odontologia3D).
 
 - **[Gemelo Digital](https://felipeflores.tech/proyectos/gemelo-digital/):** orientación de un dispositivo con ESP32-C3 y BNO08x reproducida en un modelo 3D en Android mediante BLE. [Código del proyecto](https://github.com/ffelipev2/GemeloDigitalEsp32).
 - **[Calidad del aire](https://felipeflores.tech/proyectos/calidad-aire-esp32-s3/):** monitor con ESP32-S3, pantalla local y aplicación Android para consultar mediciones por BLE.
@@ -59,4 +59,4 @@ Las auditorías anteriores, su captura técnica y la lista antigua de pendientes
 
 El [Auto RC V2 con ESP32-S3](https://felipeflores.tech/proyectos/auto-rc-v2-esp32/) se publica como proyecto nuevo, conservando la ficha anterior con Arduino MEGA y cámara Wi-Fi. Su galería utiliza seis fotografías aportadas por Felipe el 25 de noviembre de 2026, con copias WebP y originales JPEG locales en `images/auto-rc-v2/`. Las mejoras y el funcionamiento se documentan desde [autoRC_ESP32](https://github.com/ffelipev2/autoRC_ESP32). El campo opcional `improvements` explica los cambios de esta versión.
 
-El visor anatómico se presenta en `/proyectos/visor-anatomico-odontologia/`, separado de la aplicación existente en `/odontologia3D/`. Sus tres capturas reales se tomaron de la aplicación publicada el 17 de diciembre de 2026 y se guardan con originales JPEG y copias WebP de 1600 px en `images/visor-anatomico-odontologia/`. Las tecnologías se verificaron en el código y el README de `ffelipev2/odontologia3D`; la ficha delimita la autoría del software y no atribuye licencias ni autores a los modelos. La integración no copia ni modifica la aplicación.
+El visor anatómico se presenta en `/proyectos/visor-anatomico-odontologia/`. La ficha se actualizó el 18 de diciembre de 2026 con siete modelos visibles, nuevos modelos de autoría propia y hotspots anatómicos. La portada, el catálogo y los metadatos sociales usan «Implante dental en corte». La galería incluye cuatro capturas reales actuales, con originales JPEG y copias WebP de 1600 × 718 px en `images/visor-anatomico-odontologia/`. El detalle y las fuentes de la revisión están en `docs/PROYECTO-VISOR-ODONTOLOGIA.md`.

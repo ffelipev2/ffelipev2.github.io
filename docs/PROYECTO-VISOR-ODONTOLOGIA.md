@@ -1,62 +1,38 @@
-# Visor anatómico 3D para Odontología: integración en el portafolio
+# Visor anatómico 3D para Odontología: presentación en el portafolio
 
-Fecha de revisión: 17 de diciembre de 2026.
+Fecha de revisión: 18 de diciembre de 2026.
 
 ## Rutas y alcance
 
-- Ficha del portafolio: `/proyectos/visor-anatomico-odontologia/`.
-- Aplicación funcional existente: `https://felipeflores.tech/odontologia3D/`.
-- Repositorio de la aplicación: https://github.com/ffelipev2/odontologia3D.
+- Ficha: `/proyectos/visor-anatomico-odontologia/`.
+- Aplicación: https://felipeflores.tech/odontologia3D/.
+- Código: https://github.com/ffelipev2/odontologia3D.
 
-La aplicación pertenece a un repositorio independiente y no se encuentra en este checkout. Esta incorporación no crea, copia ni modifica archivos en `/odontologia3D/`. El botón «Explorar visor 3D» utiliza su URL HTTPS publicada. La ficha se incorpora como primera entrada de `data/projects.json`, por lo que se genera en portada, catálogo y menús comunes.
+La presentación se mantiene en `data/projects.json` y se genera en portada, catálogo, ficha y proyectos relacionados mediante `scripts/build-site.mjs`. La aplicación se mantiene en su repositorio independiente.
 
-## Evidencia técnica
+## Catálogo y funciones comprobadas
 
-Se revisaron el README del repositorio y estos archivos servidos por la aplicación publicada:
+La aplicación publicada muestra siete modelos: Mandíbula 1, Implante dental en corte, Tercer molar inferior con inclusión horizontal, Molar en corte longitudinal, Cráneo, Humano y Diente. Las dos mandíbulas anteriores permanecen como entradas ocultas en el catálogo del repositorio de la aplicación.
 
-- `index.html`: HTML, CSS, módulos ES y mapa de importación local de Three.js.
-- `js/main.js`: escena WebGL, OrbitControls, encuadre, controles y restauración de vistas por modelo durante la sesión.
-- `js/core/loader.js`: GLTFLoader, MeshoptDecoder, OBJLoader, MTLLoader y STLLoader; descarga con progreso y cancelación.
-- `js/core/ui.js`: catálogo, información y paneles adaptados a móvil.
-- `js/core/framing.js`: cálculo del encuadre de cámara.
-- `js/data/models.json`: cinco entradas, dos mandíbulas, cráneo, humano y diente.
-- `css/style.css`: interfaz y puntos de adaptación del visor.
+La revisión visual confirmó marcadores turquesa en la mandíbula, el implante, el tercer molar y el molar en corte longitudinal. Se abrió el hotspot «Cuerpo del implante» y se comprobó su ficha explicativa. El control Anotaciones muestra u oculta los puntos. Los marcadores se ocultan cuando la geometría los tapa. El visor permite rotar, desplazar, ampliar y recentrar la cámara, además de recuperar la vista de un modelo durante la sesión.
 
-Se verificó Three.js r160 tanto en el README como en el valor 160 exportado como REVISION por el módulo publicado. No se atribuyen React, backend, bases de datos, anotaciones anatómicas, validación clínica ni resultados de aprendizaje que no estén documentados.
+El README y el catálogo del repositorio documentan Three.js, WebGL, OrbitControls, GLB/glTF con Meshopt, OBJ/MTL y STL. La aplicación publicada tiene hotspots en el molar en corte longitudinal, aunque la versión del catálogo obtenida de GitHub durante la revisión todavía no los incluía.
 
-## Capturas reales
+## Autoría
 
-Las tres capturas se tomaron en el navegador desde la aplicación publicada, una vez cargados y renderizados los modelos. No se utilizaron imágenes genéricas ni generadas por IA.
+Felipe confirmó la autoría propia de los nuevos modelos en la solicitud de actualización. La ficha destaca el implante dental en corte, el tercer molar inferior con inclusión horizontal y el molar en corte longitudinal, además del desarrollo del visor y su interfaz. Esta atribución sustituye la descripción anterior que excluía globalmente la autoría de las geometrías y texturas. No se extiende esa atribución a todos los modelos históricos del catálogo.
 
-| Captura | Original JPEG | WebP 1600 × 764 |
-| --- | ---: | ---: |
-| Mandíbula 1 | 72.327 bytes | 30.600 bytes |
-| Mandíbula 2 con textura | 69.739 bytes | 28.758 bytes |
-| Cráneo | 63.149 bytes | 25.054 bytes |
+## Capturas actuales
 
-Los originales tienen 1920 × 917 píxeles. Las copias WebP se redujeron sin recortar la interfaz. El total de las tres copias optimizadas es 84.412 bytes. La portada y los metadatos sociales usan la captura de Mandíbula 2. Las galerías permiten abrir cada original.
+Las cuatro imágenes se capturaron desde la aplicación publicada con sus modelos renderizados. Se conservan los originales JPEG a 1920 × 861 px y copias WebP a 1600 × 718 px, sin recortar la interfaz:
 
-## Autoría y contenido
+- `implante-dental-corte`: imagen principal, tarjeta del proyecto y metadatos sociales.
+- `implante-hotspot`: ficha «Cuerpo del implante» abierta.
+- `tercer-molar-horizontal`: corte lateral con marcadores.
+- `molar-corte-longitudinal`: interior del diente con marcadores.
 
-La ficha atribuye a Felipe Flores el desarrollo del software, la interfaz y la integración del visor. Se diferencia expresamente esa autoría de la correspondiente a las geometrías y texturas de los modelos anatómicos. Las fuentes revisadas no permiten verificar autores y licencias individuales de todos los modelos; no se declaran procedencias ni licencias en la ficha.
+La galería usa estas cuatro capturas. Las capturas anteriores permanecen disponibles como archivos históricos. No se utilizan imágenes generadas ni se modifica la apariencia de los modelos.
 
-El enfoque de educación superior y colaboración interdisciplinaria procede del objetivo aportado por Felipe para esta incorporación. Se presenta como aplicación educativa, sin atribuir colaboraciones institucionales concretas ni efectos pedagógicos medidos.
+## Mantenimiento y validación
 
-## Generación y mantenimiento
-
-Se reutilizan las tarjetas, los estilos, el carrusel, la galería y la estructura de ficha existentes. No se modifican `css/portfolio.css`, `js/portfolio.js` ni el hero 3D. El generador admite ahora `applicationUrl` y `applicationLabel` para la llamada principal de una aplicación funcional, y `credits` para delimitar autoría y recursos. Los proyectos que no usan estos campos mantienen sus acciones anteriores.
-
-`npm run build` regenera portada, catálogo, menús, ficha y sitemap. `npm test` valida recursos, metadatos y rutas. Las pruebas específicas del visor están en `tests/odontologia.spec.js`; el orden editorial se comprueba en `tests/project-order.spec.js`.
-
-## Verificación de la incorporación
-
-- `npm run build`: correcto; 13 fichas, 21 HTML validados y 20 rutas de sitemap.
-- `npm test`: correcto; recursos, metadatos, enlaces internos, accesibilidad estructural y sintaxis JavaScript.
-- Regresión final: `hero.spec.js`, `odontologia.spec.js`, `project-order.spec.js`, `project-layout.spec.js` y `seo-pages.spec.js` en las cuatro configuraciones del repositorio.
-- Chrome en escritorio, tablet y Android: 61 pruebas superadas y 8 omitidas por condiciones de dispositivo.
-- WebKit con perfil iPhone: 20 pruebas superadas y 3 omitidas por condiciones de dispositivo/capacidad. WebKit se descargó desde la distribución oficial de Playwright en una carpeta de trabajo externa al repositorio para completar esa ejecución.
-- Total: 81 pruebas superadas y 11 omitidas; ningún fallo pendiente en el conjunto final. Se usan perfiles de navegador, no dispositivos físicos.
-- Comprobación visual adicional en navegador a 320, 390, 820 y 1440 px, sin desbordamiento horizontal.
-- La llamada «Explorar visor 3D» se abrió y confirmó contra la aplicación publicada; se visualizaron modelos reales durante la captura.
-- Los datos de los 12 proyectos anteriores coinciden exactamente con los de HEAD. Sus fichas generadas solo añaden la entrada del menú común.
-- Sin cambios en estilos, JavaScript de interacción, hero 3D, dependencias ni aplicación independiente.
+Ejecutar `npm run build` después de editar los datos. `npm test` comprueba recursos, metadatos, enlaces internos y sintaxis. `tests/odontologia.spec.js` comprueba la integración en portada y catálogo, la imagen principal, la autoría, los hotspots mencionados en la descripción, los originales, la carga de imágenes y el comportamiento adaptable.
