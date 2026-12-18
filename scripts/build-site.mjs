@@ -578,7 +578,7 @@ function projectDetailPage(project) {
             project.applicationUrl ? '                            <a class="button-v2 button-primary-v2" href="' + escapeHtml(project.applicationUrl) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(project.applicationLabel) + ' <span aria-hidden="true">↗</span></a>' : (
                 project.resources?.[0] ? '                            <a class="button-v2 button-primary-v2" href="' + escapeHtml(project.resources[0].url) + '" target="_blank" rel="noopener noreferrer">Ver repositorio <span aria-hidden="true">↗</span></a>' : ''
             ),
-            project.applicationUrl && project.resources?.[0] ? '                            <a class="button-v2 button-outline-v2" href="' + escapeHtml(project.resources[0].url) + '" target="_blank" rel="noopener noreferrer">Ver código fuente <span aria-hidden="true">↗</span></a>' : '',
+            project.applicationUrl && project.showSourceButton !== false && project.resources?.[0] ? '                            <a class="button-v2 button-outline-v2" href="' + escapeHtml(project.resources[0].url) + '" target="_blank" rel="noopener noreferrer">Ver código fuente <span aria-hidden="true">↗</span></a>' : '',
             project.images?.length ? '                            <a class="button-v2 button-outline-v2" href="#project-gallery-title">Ver imágenes <span aria-hidden="true">↓</span></a>' : ''
         ].filter(Boolean).join('\n'),
         '                        </div>',

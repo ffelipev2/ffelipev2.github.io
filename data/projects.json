@@ -5,15 +5,15 @@
     "cardTitle": "Visor anatómico 3D para Odontología",
     "seoTitle": "Visor anatómico 3D para Odontología | Felipe Flores",
     "seoDescription": "Visor 3D de odontología de Felipe Flores con modelos propios, implante dental en corte y hotspots anatómicos para explorar y aprender desde el navegador.",
-    "image": "/images/visor-anatomico-odontologia/implante-dental-corte.webp",
-    "imageWidth": 1600,
-    "imageHeight": 718,
+    "image": "/images/visor-anatomico-odontologia/implante-dental-corte-centrado.webp",
+    "imageWidth": 1120,
+    "imageHeight": 700,
     "alt": "Implante dental en corte con dientes vecinos, hueso y hotspots interactivos en el visor 3D",
     "heroImage": {
-      "src": "/images/visor-anatomico-odontologia/implante-dental-corte.webp",
-      "originalSrc": "/images/visor-anatomico-odontologia/implante-dental-corte-original.jpg",
-      "width": 1600,
-      "height": 718,
+      "src": "/images/visor-anatomico-odontologia/implante-dental-corte-centrado.webp",
+      "originalSrc": "/images/visor-anatomico-odontologia/implante-dental-corte-centrado-original.jpg",
+      "width": 1120,
+      "height": 700,
       "alt": "Implante dental en corte: modelo propio con marcadores anatómicos en el visor de odontología"
     },
     "tags": [
@@ -31,7 +31,7 @@
     "architecture": "La aplicación funciona en el navegador con HTML, CSS, JavaScript y Three.js sobre WebGL. Un catálogo JSON define los modelos, sus descripciones, el encuadre y las anotaciones. Los hotspots se sitúan sobre la geometría y se ocultan cuando el propio modelo los tapa al girar la vista.",
     "howItWorks": "Selecciona uno de los siete modelos del catálogo: mandíbula, implante dental en corte, tercer molar inferior con inclusión horizontal, molar en corte longitudinal, cráneo, cuerpo humano o diente. Gira, desplaza y amplía la vista; en los modelos anotados, pulsa los marcadores turquesa para abrir sus fichas. El control Anotaciones permite mostrar u ocultar los hotspots. Al volver a un modelo se recupera su vista durante la sesión, y Recentrar vista restaura el encuadre inicial.",
     "development": "La ampliación incorpora modelos propios de un implante dental en corte, un tercer molar inferior con inclusión horizontal y un molar en corte longitudinal. Los modelos GLB integran texturas y compresión Meshopt para su uso en la web. El visor admite también OBJ con materiales MTL y STL, ofrece controles táctiles y de teclado, e informa del progreso de carga con opción de reintento.",
-    "result": "La aplicación publicada reúne siete modelos visibles y hotspots en la mandíbula, el implante, el tercer molar y el molar en corte longitudinal. Las capturas muestran los nuevos modelos renderizados y una ficha de anotación abierta sobre el cuerpo del implante. Se puede explorar el catálogo desde un navegador compatible con WebGL.",
+    "result": "La aplicación publicada reúne siete modelos visibles y hotspots en la mandíbula, el implante, el tercer molar y el molar en corte longitudinal. Las capturas muestran el implante centrado y los nuevos modelos en corte con sus marcadores anatómicos. Se puede explorar el catálogo desde un navegador compatible con WebGL.",
     "applications": "Apoyo visual para clases de anatomía odontológica, demostraciones guiadas y estudio autónomo. Los cortes y las anotaciones permiten recorrer las estructuras a distintos niveles de detalle y preparar explicaciones sobre anatomía dental e implantología.",
     "credits": "Desarrollé el visor web, su interfaz y la integración del catálogo. Los nuevos modelos 3D incorporados, entre ellos el implante dental en corte, el tercer molar inferior con inclusión horizontal y el molar en corte longitudinal, son de mi autoría. El proyecto también incorpora hotspots con fichas explicativas para guiar la exploración anatómica.",
     "software": [
@@ -45,20 +45,12 @@
     ],
     "images": [
       {
-        "src": "/images/visor-anatomico-odontologia/implante-dental-corte.webp",
-        "originalSrc": "/images/visor-anatomico-odontologia/implante-dental-corte-original.jpg",
-        "width": 1600,
-        "height": 718,
+        "src": "/images/visor-anatomico-odontologia/implante-dental-corte-centrado.webp",
+        "originalSrc": "/images/visor-anatomico-odontologia/implante-dental-corte-centrado-original.jpg",
+        "width": 1120,
+        "height": 700,
         "alt": "Implante dental en corte con hotspots sobre el pilar, el implante y el hueso",
         "caption": "Implante dental en corte: modelo de autoría propia para explorar el implante, los dientes vecinos y el tejido óseo."
-      },
-      {
-        "src": "/images/visor-anatomico-odontologia/implante-hotspot.webp",
-        "originalSrc": "/images/visor-anatomico-odontologia/implante-hotspot-original.jpg",
-        "width": 1600,
-        "height": 718,
-        "alt": "Ficha del hotspot Cuerpo del implante abierta sobre el modelo tridimensional",
-        "caption": "Hotspots interactivos: al seleccionar un marcador se abre una ficha con el nombre y la explicación de la estructura."
       },
       {
         "src": "/images/visor-anatomico-odontologia/tercer-molar-horizontal.webp",
@@ -90,7 +82,8 @@
     "relatedProjects": [
       "gemelo-digital",
       "ufactory-lite-6"
-    ]
+    ],
+    "showSourceButton": false
   },
   {
     "slug": "auto-rc-v2-esp32",

@@ -24,14 +24,15 @@ Felipe confirmó la autoría propia de los nuevos modelos en la solicitud de act
 
 ## Capturas actuales
 
-Las cuatro imágenes se capturaron desde la aplicación publicada con sus modelos renderizados. Se conservan los originales JPEG a 1920 × 861 px y copias WebP a 1600 × 718 px, sin recortar la interfaz:
+La galería contiene tres capturas de la aplicación publicada, una por modelo:
 
-- `implante-dental-corte`: imagen principal, tarjeta del proyecto y metadatos sociales.
-- `implante-hotspot`: ficha «Cuerpo del implante» abierta.
-- `tercer-molar-horizontal`: corte lateral con marcadores.
-- `molar-corte-longitudinal`: interior del diente con marcadores.
+- `implante-dental-corte-centrado`: nueva captura del área del modelo, centrada y sin el menú lateral. Original JPEG y WebP de 1120 × 700 px. Se utiliza en la portada, ficha, catálogo y metadatos sociales.
+- `tercer-molar-horizontal`: corte lateral con marcadores, con original JPEG de 1920 × 861 px y WebP de 1600 × 718 px.
+- `molar-corte-longitudinal`: interior del diente con marcadores, con las mismas dimensiones que el tercer molar.
 
-La galería usa estas cuatro capturas. Las capturas anteriores permanecen disponibles como archivos históricos. No se utilizan imágenes generadas ni se modifica la apariencia de los modelos.
+Se retiró de la galería la imagen `implante-hotspot`, que repetía la vista del implante sin mostrar la ficha abierta anunciada en su descripción. Los archivos anteriores permanecen como históricos. La captura centrada usa una ruta nueva para evitar que la caché mantenga el encuadre anterior.
+
+La ficha establece `showSourceButton: false` para retirar «Ver código fuente» de las acciones de cabecera. Los enlaces de documentación permanecen en los recursos relacionados.
 
 ## Mantenimiento y validación
 
