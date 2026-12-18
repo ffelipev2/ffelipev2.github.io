@@ -21,7 +21,7 @@ test('odontología se integra en portada, catálogo y ficha con enlace a la apli
     await expect(explore).toHaveClass(/button-primary-v2/);
     await expect(page.getByRole('link', { name: 'Ver código fuente', exact: false })).toHaveCount(0);
     await expect(page.locator('.project-detail-copy > p')).toContainText('hotspots');
-    await expect(page.locator('#project-howItWorks + p')).toContainText('siete modelos');
+    await expect(page.locator('#project-howItWorks + p')).toContainText('cinco modelos');
     await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', /implante-dental-corte-centrado\.webp$/);
     await expect(page.locator('#project-credits + p')).toContainText('son de mi autoría');
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://felipeflores.tech' + route);
